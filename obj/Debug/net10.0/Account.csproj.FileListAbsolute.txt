@@ -1,0 +1,14 @@
+C:\Users\dell\source\repos\Account\Account\bin\Debug\net10.0\Account.exe
+C:\Users\dell\source\repos\Account\Account\bin\Debug\net10.0\Account.deps.json
+C:\Users\dell\source\repos\Account\Account\bin\Debug\net10.0\Account.runtimeconfig.json
+C:\Users\dell\source\repos\Account\Account\bin\Debug\net10.0\Account.dll
+C:\Users\dell\source\repos\Account\Account\bin\Debug\net10.0\Account.pdb
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.AssemblyInfo.cs
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.dll
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\refint\Account.dll
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.pdb
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\Account.genruntimeconfig.cache
+C:\Users\dell\source\repos\Account\Account\obj\Debug\net10.0\ref\Account.dll
